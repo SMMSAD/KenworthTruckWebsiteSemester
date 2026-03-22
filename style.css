@@ -1,0 +1,104 @@
+/* Box sizing order box. sets page widths in a way that makes it easier for the browser to calculate values*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 0 15px; /*makes content not sit on the edges of the screen*/
+}
+
+/*centres page content and limits how wide it can go*/
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/*navbar sits at top of every page, using display:flex to position items*/
+
+.navbar {
+    background-color: #212925;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+
+/* text-decoraction: none removes the default underline 
+and adds some bs for the nav bar*/
+
+.nav-link {
+    color:white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/*when user hovers over a link adds a subtle highlight*/
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/*makes the logo display good, max-width*/
+
+.logo {
+    max-width: 20%;
+}
+
+.index-images {
+    width: 200px;
+    height: auto;
+}
+
+.flex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+.button {
+    display: block;
+    width: 20%;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #dc3445;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #631f26;
+}
+
+/*grey box that shows page title/heading*/
+.page-header {
+    background-color: #6c757d;
+    color: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.page-image {
+    display: block;
+    
+    align-items: center;
+    width: 50%;
+    height: auto;
+}
